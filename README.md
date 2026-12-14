@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Scio logosu" width="120" />
+<img src="assets/logo.png" alt="Scio logo" width="120" />
 
 # Scio
 
-**Akademik makaleleri, bilim içeriklerini ve haberleri tek akışta topla, kendi dilinde oku.**
+**Academic papers, science articles and news in one feed, readable in your own language.**
 
 ![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
 ![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)
@@ -15,107 +15,106 @@
 
 ---
 
-Scio, dağınık kaynaklardaki içeriği tek bir uygulamada toplar, istediğin dile çevirir ve internet yokken bile okuyabilmen için cihazına kaydeder. Hesap açman gerekmez; reklam ve takip aracı yoktur.
+Scio brings content from scattered sources into a single app, translates it into the language you choose and saves it to your device so you can read it offline. No account needed, no ads and no trackers.
 
-## Ekranlar
+## Screenshots
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/02-kesfet.jpg" width="230" alt="Keşfet ekranı: ilgi alanlarına göre akademik makaleler" /><br /><sub><b>Keşfet</b> — ilgi alanına göre makaleler</sub></td>
-    <td align="center"><img src="assets/screenshots/03-bilim.jpg" width="230" alt="Bilim ekranı: Evrim Ağacı yazıları" /><br /><sub><b>Bilim</b> — Evrim Ağacı</sub></td>
-    <td align="center"><img src="assets/screenshots/04-teknoloji.jpg" width="230" alt="Teknoloji ekranı: Hacker News gönderileri" /><br /><sub><b>Teknoloji</b> — Hacker News</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/05-gundem.jpg" width="230" alt="Gündem ekranı: Türkiye ve dünyadan haberler" /><br /><sub><b>Gündem</b> — Türkiye ve dünyadan haberler</sub></td>
-    <td align="center"><img src="assets/screenshots/01-ilgi-alanlari.jpg" width="230" alt="İlk açılışta ilgi alanı seçimi" /><br /><sub><b>İlk açılış</b> — ilgi alanı seçimi</sub></td>
-    <td align="center"><img src="assets/screenshots/06-ayarlar.jpg" width="230" alt="Ayarlar ekranı" /><br /><sub><b>Ayarlar</b> — kaynaklar ve sekmeler</sub></td>
+    <td align="center"><img src="assets/screenshots/discover.jpg" width="250" alt="Discover screen: academic papers picked from your interests" /><br /><sub><b>Discover</b> · papers for your interests</sub></td>
+    <td align="center"><img src="assets/screenshots/science.jpg" width="250" alt="Science screen: Evrim Agaci articles" /><br /><sub><b>Science</b> · Evrim Agaci articles</sub></td>
+    <td align="center"><img src="assets/screenshots/technology.jpg" width="250" alt="Technology screen: Hacker News stories" /><br /><sub><b>Technology</b> · Hacker News</sub></td>
   </tr>
 </table>
 
-## Özellikler
+## Features
 
-| Bölüm | Ne yapar |
+| Section | What it does |
 |---|---|
-| **Keşfet** | arXiv, Semantic Scholar ve OpenAlex'te akademik makale arama; Türkçe sorgular otomatik olarak İngilizceye çevrilir |
-| **Bilim** | Evrim Ağacı yazıları |
-| **Teknoloji** | Hacker News gönderileri ve yorum sayıları |
-| **Gündem** | BBC Türkçe, NTV, Sözcü, Hürriyet, Reuters, The Guardian, Nature, TechCrunch, Ars Technica ve daha fazlası |
-| **Kendi kaynakların** | Herhangi bir sitenin adresini yaz, Scio RSS akışını kendisi bulsun |
-| **Çeviri** | 17 dil arasında başlık, özet ve tam metin çevirisi; web sayfalarını yerinde çevirme |
-| **Yapay zekâ özeti** | Uzun özetleri herkesin anlayacağı 2–3 paragrafa indirme |
-| **Çevrimdışı okuma** | Sayfaları görselleri ve düzeniyle birlikte tek dosya olarak kaydetme, çevirisiyle birlikte okuma |
-| **Kayıtlılar** | Makaleleri, HN gönderilerini ve Evrim Ağacı yazılarını işaretleyip sonra okuma |
-| **İlgi alanları** | Teknoloji, bilim, yapay zekâ, felsefe, tarih… akışı ilgi alanlarına göre şekillendirme |
-| **Karanlık mod** | Göz yormayan okuma için koyu tema |
+| **Discover** | Searches academic papers on arXiv, Semantic Scholar and OpenAlex; Turkish queries are translated to English automatically |
+| **Science** | Articles from Evrim Agaci, a Turkish popular-science site |
+| **Technology** | Hacker News stories with points and comment counts |
+| **Headlines** | BBC, Reuters, The Guardian, Nature, TechCrunch, Ars Technica, Turkish news outlets and more |
+| **Your own sources** | Enter any site's address and Scio finds its RSS feed |
+| **Translation** | Titles, abstracts and full text in 17 languages; web pages translated in place |
+| **AI summaries** | Turns long abstracts into 2–3 plain-language paragraphs |
+| **Offline reading** | Saves pages as a single file with their images and layout, readable together with the translation |
+| **Saved** | Bookmark papers, HN stories and Evrim Agaci articles to read later |
+| **Interests** | Shape your feed around technology, science, AI, philosophy, history and more |
+| **App language** | English and Turkish interface; follows your phone's language by default |
+| **Dark mode** | A dark theme for comfortable reading |
 
-## Çeviri motorları
+## Translation engines
 
-| Motor | Ücret | Not |
+| Engine | Cost | Notes |
 |---|---|---|
-| **MyMemory** | Ücretsiz | Varsayılan; anahtar gerekmez, doğrudan telefondan çağrılır |
-| **Anthropic** | Kendi API anahtarınla | Çeviri ve özet |
-| **OpenAI** | Kendi API anahtarınla | Çeviri ve özet |
-| **Groq** | Kendi API anahtarınla | Hızlı çeviri ve özet |
-| **Google Gemini** | Kendi API anahtarınla | Çeviri ve özet |
+| **MyMemory** | Free | Default; no key needed, called directly from the phone |
+| **Anthropic** | Your own API key | Translation and summaries |
+| **OpenAI** | Your own API key | Translation and summaries |
+| **Groq** | Your own API key | Fast translation and summaries |
+| **Google Gemini** | Your own API key | Translation and summaries |
 
-API anahtarın yalnızca cihazının güvenli deposunda şifreli tutulur ve her istekte sadece seçtiğin sağlayıcıya iletilir; sunucuda saklanmaz.
+Your API key is stored encrypted in your device's secure storage and is only passed to the provider you chose; it is never kept on the server.
 
-## Gizlilik ve güvenlik
+## Privacy and security
 
-- Hesap, reklam, analiz ya da takip aracı yok; kişisel veri toplanmaz.
-- Ayarlar, kayıtlar ve indirilen sayfalar yalnızca cihazda durur ve yedeklemeye gönderilmez.
-- Uygulama içi tarayıcı yalnızca `http(s)` adresleri açar; yerel dosya erişimi ve açılır pencereler kapalıdır.
-- Kaydedilen sayfalardan betikler ve olay işleyicileri temizlenir, sayfalar JavaScript kapalı açılır.
-- Sunucu, sayfa çekerken yerel ve özel ağ adreslerini reddeder (SSRF koruması).
+- No accounts, ads, analytics or trackers; no personal data is collected.
+- Settings, saved items and downloaded pages stay on the device and are excluded from backups.
+- The in-app browser only opens `http(s)` addresses; local file access and pop-up windows are disabled.
+- Saved pages are stripped of scripts and event handlers and are opened with JavaScript turned off.
+- When fetching pages, the server rejects local and private network addresses (SSRF protection).
 
-Gizlilik politikasının tamamı: [scio-api.scioapp.workers.dev/privacy](https://scio-api.scioapp.workers.dev/privacy)
+Full privacy policy: [scio-api.scioapp.workers.dev/privacy](https://scio-api.scioapp.workers.dev/privacy)
 
-## Teknoloji
+## Tech stack
 
 - **Expo SDK 58 · React Native 0.88 · React 19 · TypeScript (strict)**
-- **Navigasyon:** Kütüphanesiz; `App.tsx` içinde durum tabanlı, Android geri tuşu `BackHandler` ile
-- **Durum yönetimi:** Context API (`SettingsContext`, `SavedArticlesContext`, `DownloadsContext`, `CustomSourcesContext`)
-- **Depolama:** AsyncStorage, kayıtlı sayfalar için `expo-file-system`, API anahtarı için `expo-secure-store`
-- **Sunucu:** Cloudflare Worker — `/api/search`, `/api/translate`, `/api/summarize`, `/api/extract`, `/privacy`
+- **Navigation:** no library; state-based in `App.tsx`, Android back button via `BackHandler`
+- **State:** Context API (`SettingsContext`, `SavedArticlesContext`, `DownloadsContext`, `CustomSourcesContext`)
+- **Storage:** AsyncStorage, `expo-file-system` for saved pages, `expo-secure-store` for the API key
+- **Localization:** `src/i18n`, with Turkish source strings and an English dictionary
+- **Backend:** Cloudflare Worker with `/api/search`, `/api/translate`, `/api/summarize`, `/api/extract` and `/privacy`
 
-Ekran ekran akış, veri modeli ve API ayrıntıları için [ARCHITECTURE.md](ARCHITECTURE.md).
+See [ARCHITECTURE.md](ARCHITECTURE.md) for screen flows, the data model and API details.
 
-## Kurulum
+## Getting started
 
 ```bash
 npm install
 npx expo start
 ```
 
-Telefondaki **Expo Go** uygulamasıyla QR kodu okutarak anında önizleyebilirsin.
+Scan the QR code with the **Expo Go** app on your phone for an instant preview.
 
-## Derleme (EAS Build)
+## Building (EAS Build)
 
 ```bash
 npx eas-cli login
-npx eas-cli build -p android --profile preview      # doğrudan kurulabilen APK
-npx eas-cli build -p android --profile production   # Google Play için AAB
+npx eas-cli build -p android --profile preview      # installable APK
+npx eas-cli build -p android --profile production   # AAB for Google Play
 ```
 
-`production` profili her derlemede `versionCode` değerini otomatik artırır.
+The `production` profile bumps `versionCode` automatically on every build.
 
-## Proje yapısı
+## Project structure
 
 ```
-App.tsx                 Uygulama kabuğu, sekmeler ve gezinme
+App.tsx                 App shell, tabs and navigation
 src/
-  api/                  Kaynaklar (HN, RSS, haberler, arama), çeviri istemcisi, sayfa kaydetme
-  components/           Ortak bileşenler (arama çubuğu, filtreler, dil düğmesi, animasyon)
-  hooks/                İçerik çevirisi ve gecikmeli arama
-  screens/              Keşfet, Bilim, Teknoloji, Gündem, okuyucular, ayarlar…
-  store/                Context'ler ve kayıtlı sayfa deposu
-  theme/                Açık ve koyu renk paleti
-  utils/                URL, arama ve çeviri yardımcıları
-assets/                 İkon, logo ve açılış ekranı görselleri
+  api/                  Sources (HN, RSS, news, search), translation client, page saving
+  components/           Shared components (search bar, filters, language toggle, motion)
+  hooks/                Content translation and debounced search
+  i18n/                 App language detection and the English dictionary
+  screens/              Discover, Science, Technology, Headlines, readers, settings…
+  store/                Contexts and the saved-page store
+  theme/                Light and dark color palettes
+  utils/                URL, search and translation helpers
+assets/                 Icon, logo, splash and screenshots
 ```
 
-## Bilinen sınırlar
+## Known limitations
 
-- Test altyapısı henüz yok.
-- Uzun listeler `ScrollView` ile çiziliyor; mevcut öğe sayılarında sorun çıkarmıyor.
-- `DESIGN.md` ve `DESIGN_STITCH_REFERENCE.ts` tasarım araçları için hazırlanmış referanslardır, uygulama kodunda kullanılmaz.
+- There is no test suite yet.
+- Long lists are rendered with `ScrollView`; this is fine at the current item counts.
+- Article content keeps its original language; Evrim Agaci and Turkish news sources are in Turkish and can be translated in the app.
+- `DESIGN.md` and `DESIGN_STITCH_REFERENCE.ts` are references for design tools and are not used by the app.
